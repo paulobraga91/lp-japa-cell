@@ -3,339 +3,428 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Japa Cell | Conserto de Celular e Atacado em Juazeiro do Norte</title>
-<meta name="description" content="Conserto de celular com preço justo e atacado de telas, fones, carregadores e acessórios para técnicos e lojistas. Centro de Juazeiro do Norte.">
+<title>Conserto de Celular e Atacado em Juazeiro do Norte | Japa Cell</title>
+<meta name="description" content="Conserto de celular com orçamento antes do serviço e atacado de telas, fones, carregadores e acessórios para técnicos e lojistas. Centro de Juazeiro do Norte.">
+<meta property="og:title" content="Conserto de Celular e Atacado em Juazeiro do Norte | Japa Cell">
+<meta property="og:description" content="Conserto de celular com orçamento antes do serviço e atacado de telas, fones, carregadores e acessórios para técnicos e lojistas. Centro de Juazeiro do Norte.">
+<meta property="og:image" content="https://japacellatacado.com.br/img/og-japa-cell.jpg">
+<meta name="theme-color" content="#0e0e10">
+<link rel="icon" href="img/logo-japa-cell.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sofia+Sans+Extra+Condensed:wght@800;900&family=Sofia+Sans:wght@400;600;800&display=swap">
+<style>
+:root{--prata:#e9ebee;--prata2:#d5d8dd;--preto:#0e0e10;--verm:#e30613;--branco:#fff;--cinza:#4c5058;--claro:#c3c6cc;
+  --tit:"Sofia Sans Extra Condensed","Arial Narrow",Impact,sans-serif;--txt:"Sofia Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --sec:clamp(64px,9vw,120px)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font:400 1.0625rem/1.6 var(--txt);color:var(--preto);background:var(--prata);font-variant-numeric:lining-nums;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+.w{width:min(1180px,100% - 40px);margin-inline:auto}
+section{padding:var(--sec) 0;scroll-margin-top:60px}
+h1,h2,h3.g{font-family:var(--tit);font-weight:900;text-transform:uppercase;line-height:.92;letter-spacing:-.005em;text-wrap:balance}
+h2{font-size:clamp(2.6rem,5vw,4.1rem)}
+p{text-wrap:pretty}
+:focus-visible{outline:3px solid #1f7bff;outline-offset:3px}
+.i{width:1.35em;height:1.35em;flex:none}
 
-<!-- ===== PIXEL META / GTM: colar aqui o código do cliente =====
-     Evento sugerido no clique do WhatsApp: Contact (classe .js-whats; data-tipo = conserto | atacado)
-================================================================ -->
+.b{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:13px 22px;border-radius:10px;font-weight:800;line-height:1.15;text-decoration:none;transition:transform .18s,box-shadow .18s,background .18s}
+.b:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.28)}
+.b-br{background:#fff;color:var(--preto)}.b-br .i{color:#12a150}
+.b-pr{background:var(--preto);color:#fff}.b-pr .i{color:#3ddc7c}
+.b-ve{background:var(--verm);color:#fff}
+.b-li{border:2px solid var(--preto);text-decoration:none}
 
-<style>img{height:auto}
-  /* Cores do logo Japa Cell: preto, vermelho vivo, branco e prata */
-  :root{
-    --bg:#0a0a0b; --bg2:#121214; --card:#18181b; --line:#2a2a2e;
-    --txt:#ffffff; --muted:#b5b7bc; --brand:#e30613; --brand-d:#b8000c;
-    --silver:linear-gradient(180deg,#f2f3f5,#9a9ea5 55%,#d9dbde);
-    --whats:#25d366; --radius:16px;
-  }
-  *{box-sizing:border-box;margin:0;padding:0}
-  html{scroll-behavior:smooth}
-  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--txt);line-height:1.55;-webkit-font-smoothing:antialiased}
-  a{color:inherit;text-decoration:none}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-  section{padding:56px 0}
-  h1,h2,h3{line-height:1.15;letter-spacing:-.015em}
-  h2{font-size:clamp(1.5rem,4.5vw,2.2rem);margin-bottom:12px}
-  .eyebrow{display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--brand);margin-bottom:10px}
-  .lead{color:var(--muted);font-size:1.05rem;max-width:620px}
+/* topo */
+.topo{position:sticky;top:0;z-index:20;background:var(--prata);border-bottom:1px solid var(--prata2)}
+.topo .w{display:flex;align-items:center;gap:30px;height:72px}
+.logo{display:block;border-radius:8px;overflow:hidden;line-height:0;margin-right:auto}
+.logo img{width:140px;border-radius:8px}
+.topo nav{display:flex;gap:28px}
+.topo nav a{text-decoration:none;font-weight:600;padding:12px 0;box-shadow:inset 0 0 0 var(--verm)}
+.topo nav a:hover{box-shadow:inset 0 -3px 0 var(--verm)}
+.topo .b{min-height:48px;padding:10px 18px}
 
-  header{position:sticky;top:0;z-index:20;background:rgba(10,10,11,.94);backdrop-filter:blur(8px);border-bottom:2px solid var(--brand)}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-  /* logo no estilo do Instagram: JAPA branco no vermelho + CELL preto no branco */
-  .logo{display:inline-flex;font-weight:900;font-size:1.15rem;letter-spacing:.02em;border:2px solid #c9ccd1;border-radius:6px;overflow:hidden;line-height:1}
-  .logo b{background:var(--brand);color:#fff;padding:7px 9px}
-  .logo span{background:#fff;color:#0a0a0b;padding:7px 9px}
-  .brand{display:flex;align-items:center;gap:10px}
-  .brand img{width:40px;height:40px;border-radius:50%;border:2px solid #c9ccd1}
-  .pic{width:100%;display:block;object-fit:cover;border-radius:var(--radius);border:1px solid var(--line)}
-  .gallery{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
-  .gallery figure{margin:0}
-  .gallery .pic{aspect-ratio:4/5}
-  .gallery figcaption{font-size:.85rem;color:var(--muted);margin-top:6px}
-  @media(min-width:760px){.gallery{grid-template-columns:repeat(3,1fr)}}
-  nav a{font-size:.9rem;font-weight:600;color:var(--muted);margin-left:18px}
-  nav a:hover{color:#fff}
+/* a placa: moldura preta, filete branco, metade vermelha e metade preta */
+.placa{background:var(--preto);padding:9px;border-radius:30px;box-shadow:0 26px 50px -22px rgba(14,14,16,.55)}
+.placa>div{border:5px solid #fff;border-radius:22px;overflow:hidden;display:grid;grid-template-columns:1fr 1fr}
+.met{color:#fff;position:relative}
+.met.v{background:var(--verm)}.met.p{background:var(--preto)}
 
-  .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:800;border-radius:999px;padding:16px 24px;font-size:1rem;transition:transform .15s,filter .15s;border:0;cursor:pointer}
-  .btn:hover{transform:translateY(-1px);filter:brightness(1.08)}
-  .btn-whats{background:var(--whats);color:#06240f}
-  .btn-dark{background:var(--brand);color:#fff}
-  .btn svg{width:22px;height:22px;flex:none}
+.hero{padding:clamp(28px,4.4vh,54px) 0 clamp(56px,7vw,88px)}
+.hero .cab{display:grid;gap:16px;margin-bottom:clamp(24px,3.6vh,40px)}
+h1{font-size:clamp(2.65rem,6vw,5.3rem)}
+h1 em{font-style:normal;color:var(--verm)}
+.hero .cab p{color:#2b2e34;font-size:1.2rem;line-height:1.45}
+.hero .met{display:grid;grid-template-columns:1.12fr .88fr;min-height:clamp(420px,52vh,500px)}
+.hero .met .t{padding:34px 26px 34px 34px;display:flex;flex-direction:column;align-items:flex-start}
+.hero .met .q{font-weight:800;line-height:1.3;margin-bottom:12px}
+.hero .met h2{font-size:clamp(2.5rem,4vw,3.7rem)}
+.hero .met .d{font-size:1.12rem;line-height:1.45;margin:14px 0 24px}
+.hero .met .b{margin-top:auto;white-space:nowrap}
+.hero .met .f{position:relative;overflow:hidden}
+.hero .met .f img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hero .v .f img{object-position:58% 20%}
+.hero .p .f img{object-position:34% 0}
 
-  /* hero com o brilho vermelho do logo */
-  .hero{background:
-      radial-gradient(700px 360px at 90% 0,rgba(227,6,19,.35),transparent 65%),
-      radial-gradient(500px 300px at 0 100%,rgba(227,6,19,.18),transparent 70%),
-      linear-gradient(180deg,#111113,var(--bg));padding:44px 0 40px}
-  .hero h1{font-size:clamp(2rem,7.5vw,3.3rem);margin-bottom:14px;max-width:760px}
-  .hero h1 em{font-style:normal;color:var(--brand)}
-  .hero .lead{margin-bottom:22px}
-  .selos{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
-  .selos span{font-size:.78rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border:1px solid #3a3a3f;border-radius:999px;padding:6px 12px;color:#e6e7e9}
-  .selos span::before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--brand);margin-right:8px;vertical-align:middle}
+/* quem é */
+.quem{background:#fff}
+.quem .w{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(32px,6vw,84px);align-items:start}
+.quem p{font-size:clamp(1.15rem,1.7vw,1.4rem);line-height:1.5}
+.quem p+p{margin-top:18px;font-size:1.0625rem;color:var(--cinza);line-height:1.6}
 
-  /* dois caminhos */
-  .paths{display:grid;gap:16px}
-  .path{border-radius:20px;padding:26px;display:flex;flex-direction:column;gap:12px;border:1px solid var(--line);background:var(--card)}
-  .path.dark{background:linear-gradient(160deg,#2a0004,#18181b 70%);border-color:rgba(227,6,19,.55)}
-  .path .tag{align-self:flex-start;font-size:.75rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:5px 10px;border-radius:999px;background:#fff;color:#0a0a0b}
-  .path.dark .tag{background:var(--brand);color:#fff}
-  .path h2{font-size:1.5rem;margin:0}
-  .path p{color:var(--muted)}
-  .path ul{list-style:none;display:grid;gap:6px;margin:4px 0 8px}
-  .path li{padding-left:22px;position:relative;color:var(--muted);font-size:.96rem}
-  .path li::before{content:"✓";position:absolute;left:0;color:var(--brand);font-weight:900}
-  .path .btn{margin-top:auto}
+/* conserto */
+.cons .cab{max-width:760px;margin-bottom:clamp(32px,4vw,56px)}
+.cons .cab p{margin-top:18px;color:#33363d;max-width:58ch;font-size:1.12rem}
+.cons .g2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);gap:clamp(32px,6vw,80px);align-items:center}
+.apar{width:100%;max-width:500px;height:auto;display:block;margin-inline:auto}
+.apar .tr{fill:none;stroke:var(--preto);stroke-width:2.5;stroke-linejoin:round;stroke-linecap:round}
+.apar .fd{fill:#fff}.apar .fx{fill:var(--prata2)}
+.apar .pt circle{fill:var(--preto);transition:fill .2s}
+.apar .pt text{fill:#fff;font:800 17px var(--txt);text-anchor:middle}
+.apar g .fx{transition:fill .2s}
+.def{list-style:none;border-top:2px solid var(--preto)}
+.def li{border-bottom:1px solid #b9bdc4}
+.def a{display:grid;grid-template-columns:34px 1fr auto;gap:16px;align-items:center;padding:17px 0;text-decoration:none;transition:padding .2s}
+.def .n{width:34px;height:34px;border-radius:50%;background:var(--preto);color:#fff;font-weight:800;display:grid;place-items:center;transition:background .2s}
+.def h3{font-size:1.28rem;font-weight:800;line-height:1.2}
+.def p{color:var(--cinza);line-height:1.45;margin-top:3px}
+.def .i{width:26px;height:26px;color:#12823f;transition:transform .2s}
+.def a:hover .n{background:var(--verm)}.def a:hover .i{transform:scale(1.15)}
+.def a:hover h3{color:#c00310}
+.cons:has(.d1:hover) .p1 .fx,.cons:has(.d2:hover) .p2 .fx,.cons:has(.d3:hover) .p3 .fx,.cons:has(.d4:hover) .p4 .fx,.cons:has(.d5:hover) .p5 .fx{fill:#ff8d93}
+.cons:has(.d1:hover) .p1 circle,.cons:has(.d2:hover) .p2 circle,.cons:has(.d3:hover) .p3 circle,.cons:has(.d4:hover) .p4 circle,.cons:has(.d5:hover) .p5 circle{fill:var(--verm)}
+.outro{margin-top:26px;display:flex;flex-wrap:wrap;gap:14px 20px;align-items:center}
 
-  .photo{aspect-ratio:4/3;border-radius:var(--radius);border:1.5px dashed #3a3a3f;background:repeating-linear-gradient(45deg,#141416,#141416 12px,#18181b 12px,#18181b 24px);display:flex;align-items:center;justify-content:center;text-align:center;color:#6f7177;font-size:.85rem;padding:16px}
+/* passos */
+.passos{background:var(--verm);color:#fff}
+.passos h2{max-width:15ch}
+.passos ol{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);margin-top:clamp(36px,5vw,64px)}
+.passos li{padding:0 34px;border-left:2px solid rgba(255,255,255,.5)}
+.passos li:first-child{padding-left:0;border:0}
+.passos .n{font:900 clamp(5rem,9vw,8rem)/.8 var(--tit);display:block;margin-bottom:20px}
+.passos h3{font-size:1.4rem;font-weight:800;line-height:1.2;margin-bottom:6px}
+.passos li p{max-width:32ch}
 
-  .grid{display:grid;gap:16px;margin-top:28px}
-  .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:22px}
-  .card h3{font-size:1.08rem;margin-bottom:6px}
-  .card p{color:var(--muted);font-size:.95rem}
-  .ico{width:42px;height:42px;border-radius:12px;background:rgba(227,6,19,.16);color:var(--brand);display:flex;align-items:center;justify-content:center;margin-bottom:14px;font-size:1.25rem}
+/* atacado */
+.atac{background:var(--preto);color:#fff}
+.atac .cab{display:grid;grid-template-columns:1.25fr 1fr;gap:clamp(28px,5vw,72px);align-items:end;margin-bottom:clamp(32px,4vw,52px)}
+.atac .cab p{color:#dcdee2;font-size:1.12rem}
+.atac .g2{display:grid;grid-template-columns:minmax(0,1.32fr) minmax(0,1fr);gap:28px;align-items:stretch}
+.fotos{display:grid;grid-template-columns:repeat(3,1fr);grid-template-rows:1fr 186px;gap:14px}
+.fotos figure{position:relative;border-radius:14px;overflow:hidden;background:#222}
+.fotos img{width:100%;height:100%;object-fit:cover}
+.fotos .gr{grid-column:1/-1;min-height:380px}
+.fotos img{position:absolute;inset:0}
+figcaption{position:absolute;left:0;bottom:0;background:var(--preto);color:#fff;font-weight:600;font-size:.95rem;line-height:1.25;padding:8px 14px;border-radius:0 12px 0 0}
+.nota{background:#fff;color:var(--preto);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.nota .h{background:var(--verm);color:#fff;padding:20px 26px 18px}
+.nota .h h3{font-size:2.3rem}
+.nota .h p{line-height:1.4;margin-top:6px}
+.nota .l{padding:8px 26px 0;flex:1;display:grid}
+.nota label{display:flex;align-items:center;gap:14px;min-height:48px;border-bottom:1px solid #cfd3d9;font-weight:600;font-size:1.1rem;cursor:pointer}
+.nota label:hover{color:#c00310}
+.nota input{appearance:none;width:24px;height:24px;border:2px solid var(--preto);border-radius:5px;flex:none;display:grid;place-items:center;cursor:pointer;background:#fff}
+.nota input:checked{background:var(--verm);border-color:var(--verm)}
+.nota input:checked::after{content:"";width:6px;height:12px;border:solid #fff;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.nota .f{padding:20px 26px 26px}
+.nota .f .b{width:100%}
+.args{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(24px,4vw,56px);margin-top:clamp(36px,4.5vw,56px)}
+.args h3{font-size:1.28rem;font-weight:800;line-height:1.2;margin-bottom:6px}
+.args p{color:#cfd2d7}
 
-  .alt{background:var(--bg2)}
-  /* atacado em destaque vermelho */
-  .dark-sec{background:linear-gradient(180deg,#1a0003,#0a0a0b);border-top:2px solid var(--brand);border-bottom:2px solid var(--brand)}
-  .dark-sec .lead{color:#d0d2d6}
-  .dark-sec .card{background:rgba(255,255,255,.04);border-color:#3a1a1d}
-  .dark-sec .card p{color:#c2c4c9}
+/* dúvidas */
+.duv{background:#fff}
+.duv .w{display:grid;grid-template-columns:1fr 1.7fr;gap:clamp(28px,6vw,84px);align-items:start}
+.duv .cab p{color:var(--cinza);margin:16px 0 22px;max-width:34ch}
+details{border-bottom:1px solid #c6cad0}
+details:first-child{border-top:2px solid var(--preto)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;font-weight:800;font-size:1.2rem;line-height:1.3;padding:20px 0}
+summary::-webkit-details-marker{display:none}
+summary:hover{color:#c00310}
+summary::after{content:"";width:13px;height:13px;border:solid var(--verm);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-3px,-3px);flex:none;margin-right:6px;transition:transform .2s}
+details[open] summary::after{transform:rotate(225deg) translate(-3px,-3px)}
+details p{padding:0 40px 22px 0;color:#33363d;max-width:62ch}
 
-  .prod{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:26px}
-  .prod div{background:#fff;color:#0a0a0b;border-radius:14px;padding:18px 14px;text-align:center;font-weight:800;font-size:.95rem;box-shadow:inset 0 -4px 0 var(--brand)}
-  .prod span{display:block;font-size:1.6rem;margin-bottom:6px}
+/* endereço */
+.onde .w{display:grid;grid-template-columns:420px 1fr;gap:clamp(36px,7vw,96px);align-items:center}
+.onde .placa>div{display:block}
+.onde .placa img{width:100%}
+.end{font-style:normal}
+.end .rua{display:block;font:900 clamp(2.6rem,5vw,4.1rem)/.92 var(--tit);text-transform:uppercase}
+.end .num{display:block;font:900 clamp(7rem,15vw,12.5rem)/.8 var(--tit);color:var(--verm);margin:12px 0 18px -4px}
+.end .bai{font-size:1.25rem;font-weight:600}
+.onde h2{font:800 1.12rem/1.3 var(--txt);text-transform:none;letter-spacing:0;margin-bottom:14px}
+.onde dl{display:grid;grid-template-columns:auto 1fr;gap:6px 18px;margin:22px 0 28px}
+.onde dt{font-weight:800}
+.bts{display:flex;flex-wrap:wrap;gap:12px}
 
-  .steps{counter-reset:s;display:grid;gap:14px;margin-top:28px}
-  .step{display:flex;gap:16px;align-items:flex-start;background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
-  .step::before{counter-increment:s;content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:var(--brand);color:#fff;font-weight:900;display:flex;align-items:center;justify-content:center}
-  .step p{color:var(--muted);font-size:.95rem}
+/* fecho */
+.fim{padding-top:0}
+.fim .met{padding:clamp(28px,4vw,54px);text-decoration:none;display:flex;justify-content:space-between;align-items:center;gap:20px;transition:background .2s}
+.fim .met strong{display:block;font:900 clamp(2.1rem,4.4vw,3.7rem)/.92 var(--tit);text-transform:uppercase}
+.fim .met span span{display:block;margin-top:10px;line-height:1.4}
+.fim .met .i{width:clamp(40px,4.4vw,58px);height:clamp(40px,4.4vw,58px);transition:transform .2s}
+.fim .v:hover{background:#c90511}.fim .p:hover{background:#232327}.fim .met:hover .i{transform:scale(1.1)}
+footer{background:var(--preto);color:var(--claro);padding:38px 0}
+footer .w{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-between;align-items:center}
+footer .logo{margin:0}footer .logo img{width:120px}
+footer a{color:#fff}
 
-  details{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin-top:10px}
-  summary{cursor:pointer;font-weight:700;list-style:none;display:flex;justify-content:space-between;gap:12px}
-  summary::-webkit-details-marker{display:none}
-  summary::after{content:"+";color:var(--brand);font-size:1.3rem;line-height:1}
-  details[open] summary::after{content:"–"}
-  details p{color:var(--muted);margin-top:10px;font-size:.96rem}
+.barra{display:none}
 
-  .local{display:grid;gap:20px}
-  .info p{margin-bottom:10px;color:var(--muted)}
-  .info strong{color:var(--txt)}
-  .map{border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);min-height:260px}
-  .map iframe{width:100%;height:100%;min-height:260px;border:0;filter:grayscale(.2)}
+.js .ent{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s cubic-bezier(.2,.7,.2,1)}
+.js .ent.on{opacity:1;transform:none}
 
-  .final{text-align:center;background:radial-gradient(700px 300px at 50% 0,rgba(227,6,19,.3),transparent 70%)}
-  .final .lead{margin:0 auto 24px}
-  .final .ctas{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
-
-  footer{border-top:1px solid var(--line);padding:26px 0 96px;color:#7a7c82;font-size:.85rem;text-align:center}
-
-  .float{position:fixed;right:16px;bottom:16px;z-index:30;width:60px;height:60px;border-radius:50%;background:var(--whats);display:flex;align-items:center;justify-content:center;box-shadow:0 8px 24px rgba(0,0,0,.5)}
-  .float svg{width:32px;height:32px;fill:#fff}
-
-  @media(max-width:600px){ nav{display:none} }
-  @media(min-width:760px){
-    section{padding:80px 0}
-    .hero{padding:72px 0 56px}
-    .paths{grid-template-columns:1fr 1fr}
-    .grid-3{grid-template-columns:repeat(3,1fr)}
-    .split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-    .prod{grid-template-columns:repeat(4,1fr)}
-    .steps{grid-template-columns:repeat(3,1fr)}
-    .step{flex-direction:column}
-    .local{grid-template-columns:1fr 1fr}
-    footer{padding-bottom:30px}
-  }
+@media(max-width:1000px){
+  .hero .cab p{max-width:60ch}
+  .hero .met{grid-template-columns:1fr;grid-template-rows:auto 270px;min-height:0}
+  .hero .v .f img{object-position:50% 9%}.hero .p .f img{object-position:50% 8%}
+  .hero .met .t{padding:26px 24px}
+  .atac .g2,.atac .cab{grid-template-columns:1fr}
+  .onde .w{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:36px}
+}
+@media(max-width:760px){
+  body{padding-bottom:0}
+  .w{width:calc(100% - 32px)}
+  .topo nav{display:none}
+  .topo .w{height:60px}.logo img{width:116px}
+  .topo .b{min-height:44px;padding:8px 14px;font-size:1rem}
+  .hero{padding:18px 0 56px}
+  .hero .cab{gap:9px;margin-bottom:16px}
+  .hero .cab p{font-size:1.03rem;line-height:1.4}
+  .placa{padding:6px;border-radius:24px}
+  .placa>div{border-width:4px;border-radius:18px;grid-template-columns:1fr}
+  .hero .met{grid-template-columns:1fr 34%;grid-template-rows:auto}
+  .hero .v .f img{object-position:58% 20%}.hero .p .f img{object-position:30% 0}
+  .hero .met .t{padding:18px 16px 18px 18px}
+  .hero .met .q{margin-bottom:6px;font-size:1rem}
+  .hero .met h2{font-size:2.15rem}
+  .hero .met .d{margin:8px 0 14px;font-size:1rem;line-height:1.35}
+  .hero .met .b{font-size:1rem;padding:10px 14px;min-height:50px;gap:8px}
+  .quem .w,.cons .g2,.duv .w,.onde .w{grid-template-columns:minmax(0,1fr)}
+  .apar{max-width:350px}
+  .passos ol{grid-template-columns:1fr;gap:30px}
+  .passos li,.passos li:first-child{padding:0;border:0;display:grid;grid-template-columns:74px 1fr;column-gap:12px;grid-template-rows:auto 1fr}
+  .passos .n{font-size:6.2rem;margin:0;grid-row:1/3}
+  .fotos{grid-template-columns:1fr 1fr;grid-template-rows:none;gap:10px}
+  .fotos .gr{min-height:0;aspect-ratio:1130/780}
+  .fotos .ult{grid-column:1/-1}
+  .fotos figure:not(.gr){min-height:190px}
+  .fotos .ult:not(.gr){min-height:236px}
+  .nota .h,.nota .l,.nota .f{padding-left:20px;padding-right:20px}
+  .args{grid-template-columns:1fr}
+  details p{padding-right:0}
+  .onde .placa{max-width:420px}
+  .bts .b{flex:1 1 100%}
+  .fim .met+.met{border-top:0}
+  footer{padding:32px 0 104px}footer .w{flex-direction:column;align-items:flex-start}
+  .barra{display:grid;grid-template-columns:1fr 1fr;position:fixed;inset:auto 10px 10px;z-index:30;border:3px solid #fff;outline:4px solid var(--preto);border-radius:14px;overflow:hidden;visibility:hidden;transform:translateY(130%);transition:transform .3s,visibility .3s}
+  .barra.on{visibility:visible;transform:none}
+  .barra a{display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;color:#fff;font-weight:800;text-decoration:none}
+  .barra .v{background:var(--verm)}.barra .p{background:var(--preto)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}.js .ent{opacity:1;transform:none}}
 </style>
-<link rel="canonical" href="https://japacellatacado.com.br/">
 
 <!--pb5-rastreio {"pixel": "990217383960763"}-->
 <script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','990217383960763');fbq('track','PageView');</script>
+<script>document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="wa.me/"],a[href*="api.whatsapp.com"],a[data-wa]');if(!a)return;if(window.fbq)fbq('track','Lead');window.dataLayer=window.dataLayer||[];dataLayer.push({event:'whatsapp_click'});},true);</script>
 <!--/pb5-rastreio-->
 <!--pb5-seo-->
+<link rel="canonical" href="https://japacellatacado.com.br/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://japacellatacado.com.br/">
 <meta property="og:locale" content="pt_BR">
-<meta property="og:title" content="Japa Cell | Conserto de Celular e Atacado em Juazeiro do Norte">
-<meta property="og:description" content="Conserto de celular com preço justo e atacado de telas, fones, carregadores e acessórios para técnicos e lojistas. Centro de Juazeiro do Norte.">
-<meta property="og:image" content="https://japacellatacado.com.br/img/japa-fachada.jpg">
 <meta name="twitter:card" content="summary_large_image">
-<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobilePhoneStore", "@id": "https://japacellatacado.com.br/#negocio", "name": "Japa Cell", "url": "https://japacellatacado.com.br/", "description": "Conserto de celular com preço justo e atacado de telas, fones, carregadores e acessórios para técnicos e lojistas. Centro de Juazeiro do Norte.", "telephone": "+5588996431767", "image": "https://japacellatacado.com.br/img/japa-fachada.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Rua da Conceição, 405, Centro", "addressLocality": "Juazeiro do Norte", "addressRegion": "CE", "postalCode": "63010-222", "addressCountry": "BR"}, "sameAs": ["https://www.instagram.com/japacell_atacado/"], "hasMap": "https://maps.google.com/maps?cid=14542421261535629465", "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Conserto de celular"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de tela"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de bateria"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Venda de peças e acessórios no atacado"}}]}, {"@type": "FAQPage", "@id": "https://japacellatacado.com.br/#duvidas", "mainEntity": [{"@type": "Question", "name": "Quanto custa o conserto?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do modelo e do defeito. Manda o modelo e o problema no WhatsApp que passamos o valor antes de qualquer serviço."}}, {"@type": "Question", "name": "Demora quanto tempo?", "acceptedAnswer": {"@type": "Answer", "text": "Muitos serviços, como troca de tela e bateria, saem no mesmo dia quando a peça está em estoque."}}, {"@type": "Question", "name": "Preciso ter CNPJ para comprar no atacado?", "acceptedAnswer": {"@type": "Answer", "text": "Atendemos técnicos e lojistas. Chama no WhatsApp, conta o que você precisa e passamos as condições."}}, {"@type": "Question", "name": "Vocês vendem capinhas?", "acceptedAnswer": {"@type": "Answer", "text": "Nosso foco é peças, telas e acessórios eletrônicos (fones, carregadores, cabos, power banks)."}}, {"@type": "Question", "name": "Abre em feriado?", "acceptedAnswer": {"@type": "Answer", "text": "Não abrimos em feriados. Nos demais dias, chama no WhatsApp para confirmar o horário."}}]}, {"@type": "WebSite", "@id": "https://japacellatacado.com.br/#site", "url": "https://japacellatacado.com.br/", "name": "Japa Cell", "inLanguage": "pt-BR"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MobilePhoneStore", "@id": "https://japacellatacado.com.br/#negocio", "name": "Japa Cell", "url": "https://japacellatacado.com.br/", "description": "Conserto de celular com orçamento antes do serviço e atacado de telas, fones, carregadores e acessórios para técnicos e lojistas. Centro de Juazeiro do Norte.", "telephone": "+5588996431767", "image": "https://japacellatacado.com.br/img/og-japa-cell.jpg", "address": {"@type": "PostalAddress", "streetAddress": "Rua da Conceição, 405, Centro", "addressLocality": "Juazeiro do Norte", "addressRegion": "CE", "postalCode": "63010-222", "addressCountry": "BR"}, "sameAs": ["https://www.instagram.com/japacell_atacado/"], "hasMap": "https://maps.google.com/maps?cid=14542421261535629465", "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Conserto de celular"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de tela"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Troca de bateria"}}, {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Venda de peças e acessórios no atacado"}}]}, {"@type": "FAQPage", "@id": "https://japacellatacado.com.br/#duvidas", "mainEntity": [{"@type": "Question", "name": "Quanto custa o conserto do celular?", "acceptedAnswer": {"@type": "Answer", "text": "Depende do modelo e do defeito. Manda o modelo e o problema no WhatsApp que passamos o valor antes de qualquer serviço."}}, {"@type": "Question", "name": "Demora quanto tempo?", "acceptedAnswer": {"@type": "Answer", "text": "Muitos serviços, como troca de tela e bateria, saem no mesmo dia quando a peça está em estoque."}}, {"@type": "Question", "name": "Preciso ter CNPJ para comprar no atacado?", "acceptedAnswer": {"@type": "Answer", "text": "Atendemos técnicos e lojistas. Chama no WhatsApp, conta o que você precisa e passamos as condições."}}, {"@type": "Question", "name": "Vocês vendem capinhas?", "acceptedAnswer": {"@type": "Answer", "text": "Nosso foco é peças, telas e acessórios eletrônicos: fones, carregadores, cabos e power banks."}}, {"@type": "Question", "name": "Abre em feriado?", "acceptedAnswer": {"@type": "Answer", "text": "Não abrimos em feriados. Nos demais dias, chama no WhatsApp para confirmar o horário."}}, {"@type": "Question", "name": "Onde fica a Japa Cell em Juazeiro do Norte?", "acceptedAnswer": {"@type": "Answer", "text": "Na Rua da Conceição, 405, no Centro. A fachada é vermelha, com a placa Japa Cell."}}]}, {"@type": "WebSite", "@id": "https://japacellatacado.com.br/#site", "url": "https://japacellatacado.com.br/", "name": "Japa Cell", "inLanguage": "pt-BR"}]}</script>
 <!--/pb5-seo-->
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></symbol></svg>
 
-<header>
-  <div class="wrap">
-    <div class="brand"><div class="logo"><b>JAPA</b><span>CELL</span></div></div>
-    <nav><a href="#conserto">Conserto</a><a href="#atacado">Atacado</a><a href="#local">Onde estamos</a></nav>
+<header class="topo"><div class="w">
+  <a class="logo" href="#inicio"><img src="img/logo-japa-cell.jpg" alt="Japa Cell" width="392" height="126"></a>
+  <nav aria-label="Seções"><a href="#conserto">Conserto</a><a href="#atacado">Atacado</a><a href="#duvidas">Dúvidas</a><a href="#onde">Onde fica</a></nav>
+  <a class="b b-pr" data-wa href="https://wa.me/5588996431767?text=Ol%C3%A1!%20Vi%20a%20Japa%20Cell%20pelo%20site."><svg class="i" aria-hidden="true"><use href="#wa"/></svg>WhatsApp</a>
+</div></header>
+
+<main id="inicio">
+<section class="hero"><div class="w">
+  <div class="cab">
+    <h1>Conserto de celular e peças no atacado em <em>Juazeiro</em></h1>
+    <p>Orçamento do conserto antes do serviço. Telas e acessórios para técnicos e lojistas, no Centro da cidade.</p>
   </div>
-</header>
-
-<!-- HERO com os dois caminhos -->
-<section class="hero">
-  <div class="wrap">
-    <span class="eyebrow">Centro de Juazeiro do Norte</span>
-    <h1>Celular consertado com <em>preço justo</em> e peça boa.</h1>
-    <p class="lead">Assistência técnica para quem precisa do celular de volta, e atacado de peças e acessórios para técnicos e lojistas da região.</p>
-    <div class="selos"><span>Vendas no atacado</span><span>Assistência técnica especializada</span><span>Qualidade e confiança</span></div>
-
-    <div class="paths">
-      <div class="path">
-        <span class="tag">Para você</span>
-        <h2>Consertar meu celular</h2>
-        <p>Tela quebrada, bateria fraca, não carrega? Traz que a gente resolve.</p>
-        <ul>
-          <li>Orçamento antes do serviço</li>
-          <li>Troca de tela, bateria e conector</li>
-          <li>Atendimento atencioso, sem enrolação</li>
-        </ul>
-        <a class="btn btn-whats js-whats" data-tipo="conserto" data-origem="hero" href="#" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
-          Pedir orçamento do conserto
-        </a>
+  <div class="placa" id="placa"><div>
+    <div class="met v">
+      <div class="t">
+        <p class="q">Seu celular quebrou?</p>
+        <h2>Quero consertar</h2>
+        <p class="d">Tela quebrada, bateria fraca, não carrega? Traz que a gente resolve.</p>
+        <a class="b b-br" data-wa="Quero um orçamento para consertar meu celular. Modelo:" href="https://wa.me/5588996431767?text=Ol%C3%A1!%20Vi%20a%20Japa%20Cell%20pelo%20site.%20Quero%20um%20or%C3%A7amento%20para%20consertar%20meu%20celular.%20Modelo%3A"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Pedir orçamento</a>
       </div>
-      <div class="path dark">
-        <span class="tag">Para técnicos e lojistas</span>
-        <h2>Comprar no atacado</h2>
-        <p>Telas, fones, carregadores, cabos e acessórios com preço de atacado para revender ou usar na bancada.</p>
-        <ul>
-          <li>Telas para os modelos mais procurados</li>
-          <li>Acessórios com giro rápido na loja</li>
-          <li>Preço justo para quem compra sempre</li>
-        </ul>
-        <a class="btn btn-whats js-whats" data-tipo="atacado" data-origem="hero" href="#" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
-          Pedir tabela de atacado
-        </a>
+      <div class="f"><img src="img/teste-de-tela.jpg" alt="Mãos testando a tela de um celular aberto na bancada" width="563" height="825" fetchpriority="high"></div>
+    </div>
+    <div class="met p">
+      <div class="t">
+        <p class="q">É técnico ou lojista?</p>
+        <h2>Quero comprar no atacado</h2>
+        <p class="d">Telas, fones, carregadores e cabos para a bancada ou para revender.</p>
+        <a class="b b-br" data-wa="Sou técnico/lojista e quero a tabela de atacado." href="https://wa.me/5588996431767?text=Ol%C3%A1!%20Vi%20a%20Japa%20Cell%20pelo%20site.%20Sou%20t%C3%A9cnico%2Flojista%20e%20quero%20a%20tabela%20de%20atacado."><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Pedir tabela</a>
       </div>
+      <div class="f"><img src="img/telas-atacado.jpg" alt="Caixa laranja de telas Diamonds Parts para celular" width="560" height="745"></div>
+    </div>
+  </div></div>
+</div></section>
+
+<section class="quem"><div class="w">
+  <h2>Conserta o celular e abastece quem conserta</h2>
+  <div>
+    <p>A Japa Cell é uma assistência técnica de celular e loja de peças e acessórios no atacado, na Rua da Conceição, 405, Centro de Juazeiro do Norte, Ceará.</p>
+    <p>Quem está com o aparelho quebrado manda o modelo e o defeito pelo WhatsApp (88) 99643-1767 e recebe o orçamento. Técnicos e lojistas do Cariri pedem a tabela de atacado pelo mesmo número.</p>
+  </div>
+</div></section>
+
+<section class="cons" id="conserto"><div class="w">
+  <div class="cab ent">
+    <h2>Conserto de celular:<br>onde está o defeito?</h2>
+    <p>Você explica o problema, a gente avalia e passa o valor antes de começar. Toque no defeito para chamar já com a mensagem pronta.</p>
+  </div>
+  <div class="g2">
+    <svg class="apar" viewBox="0 0 470 480" role="img" aria-label="Desenho de um celular aberto com tela, bateria, conector de carga, som e câmera numerados">
+      <path class="tr" d="M208 236h16c10 0 10 14 20 14h20"/><path class="tr" d="M208 246h12c10 0 10 14 20 14h24"/>
+      <g class="p1"><rect class="tr fd" x="14" y="20" width="194" height="440" rx="30"/><rect class="tr fx" x="26" y="32" width="170" height="416" rx="20"/><circle class="tr fd" cx="111" cy="50" r="6"/>
+        <path class="tr" d="M196 118l-46 34-22-14-34 40 18 30-40 26M150 152l10 44 36 18M94 178l-68-22M112 208l30 38-12 46M160 196l-18 50"/></g>
+      <rect class="tr fd" x="262" y="20" width="194" height="440" rx="30"/>
+      <g class="p5"><rect class="tr fx" x="276" y="36" width="78" height="96" rx="20"/><circle class="tr fd" cx="300" cy="62" r="13"/><circle class="tr" cx="300" cy="62" r="5"/><circle class="tr fd" cx="300" cy="104" r="13"/><circle class="tr" cx="300" cy="104" r="5"/><circle class="tr fd" cx="334" cy="62" r="5"/></g>
+      <path class="tr" d="M368 40h60q14 0 14 14v84h-74zM380 56h22v22h-22zM412 56h16v12h-16zM380 92h34v32h-34zM386 92v-6M394 92v-6M402 92v-6M424 88v36"/>
+      <g class="p2"><rect class="tr fx" x="278" y="152" width="116" height="222" rx="12"/><path class="tr" d="M318 152v-10h36v10"/><path class="tr" d="M342 222l-22 38h28l-18 38"/></g>
+      <path class="tr" d="M408 152h34v222h-34zM416 170h18M416 182h18M416 194h18M416 300h18M416 312h18"/>
+      <g class="p4"><rect class="tr fx" x="278" y="392" width="56" height="50" rx="10"/><path class="tr" d="M290 406v22M300 406v22M310 406v22M320 406v22"/></g>
+      <g class="p3"><rect class="tr fx" x="346" y="406" width="54" height="54" rx="8"/><rect class="tr fd" x="357" y="442" width="32" height="10" rx="5"/></g>
+      <path class="tr" d="M412 392h30v34q0 14-14 16h-16z"/>
+      <g class="pt p1"><circle cx="111" cy="346" r="19"/><text x="111" y="352">1</text></g>
+      <g class="pt p2"><circle cx="336" cy="336" r="19"/><text x="336" y="342">2</text></g>
+      <g class="pt p3"><circle cx="373" cy="410" r="19"/><text x="373" y="416">3</text></g>
+      <g class="pt p4"><circle cx="280" cy="394" r="19"/><text x="280" y="400">4</text></g>
+      <g class="pt p5"><circle cx="352" cy="118" r="19"/><text x="352" y="124">5</text></g>
+    </svg>
+    <div>
+      <ul class="def">
+        <li><a class="d1" data-wa="Quero um orçamento para trocar a tela. Modelo:" href="https://wa.me/5588996431767"><span class="n">1</span><span><h3>Troca de tela</h3><p>Tela trincada, touch falhando ou imagem manchada.</p></span><svg class="i" aria-hidden="true"><use href="#wa"/></svg></a></li>
+        <li><a class="d2" data-wa="Quero um orçamento para trocar a bateria. Modelo:" href="https://wa.me/5588996431767"><span class="n">2</span><span><h3>Troca de bateria</h3><p>Celular descarregando rápido ou desligando sozinho.</p></span><svg class="i" aria-hidden="true"><use href="#wa"/></svg></a></li>
+        <li><a class="d3" data-wa="Meu celular não carrega direito e quero um orçamento. Modelo:" href="https://wa.me/5588996431767"><span class="n">3</span><span><h3>Conector de carga</h3><p>Não carrega, só carrega em uma posição ou carrega devagar.</p></span><svg class="i" aria-hidden="true"><use href="#wa"/></svg></a></li>
+        <li><a class="d4" data-wa="Meu celular está com problema no som ou no microfone e quero um orçamento. Modelo:" href="https://wa.me/5588996431767"><span class="n">4</span><span><h3>Som e microfone</h3><p>Ninguém te escuta na ligação ou o alto-falante está falhando.</p></span><svg class="i" aria-hidden="true"><use href="#wa"/></svg></a></li>
+        <li><a class="d5" data-wa="Meu celular está com problema na câmera e quero um orçamento. Modelo:" href="https://wa.me/5588996431767"><span class="n">5</span><span><h3>Conserto de câmera</h3><p>Câmera embaçada, tremendo ou que não abre.</p></span><svg class="i" aria-hidden="true"><use href="#wa"/></svg></a></li>
+      </ul>
+      <div class="outro"><a class="b b-ve" data-wa="Meu celular está com outro defeito e quero um orçamento. Modelo e defeito:" href="https://wa.me/5588996431767"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Contar outro defeito</a></div>
     </div>
   </div>
-</section>
+</div></section>
 
-<!-- CONSERTO -->
-<section id="conserto" class="alt">
-  <div class="wrap">
-    <div class="split">
-      <div>
-        <span class="eyebrow">Assistência técnica</span>
-        <h2>Seu celular de volta funcionando</h2>
-        <p class="lead">Você explica o problema, a gente avalia e passa o valor antes de começar. Só faz se você aprovar.</p>
+<section class="passos"><div class="w">
+  <h2>Nada é feito sem você aprovar o valor</h2>
+  <ol>
+    <li><span class="n" aria-hidden="true">1</span><h3>Chama no WhatsApp</h3><p>Diz o modelo e o defeito. A gente já adianta uma ideia de valor.</p></li>
+    <li><span class="n" aria-hidden="true">2</span><h3>Traz o aparelho</h3><p>Avaliamos na hora e você aprova o orçamento.</p></li>
+    <li><span class="n" aria-hidden="true">3</span><h3>Pega funcionando</h3><p>Serviço feito e testado na sua frente.</p></li>
+  </ol>
+</div></section>
+
+<section class="atac" id="atacado"><div class="w">
+  <div class="cab ent">
+    <h2>Peças e acessórios para celular no atacado</h2>
+    <p>Técnico ou lojista do Cariri: compre direto da Japa Cell, no Centro de Juazeiro do Norte, sem esperar frete de fora.</p>
+  </div>
+  <div class="g2">
+    <div class="fotos">
+      <figure class="gr"><img src="img/caixas-de-telas.jpg" alt="Mão sobre caixas de telas Diamonds Parts, com mais telas empilhadas ao fundo" width="1130" height="780" loading="lazy" style="object-position:50% 85%"><figcaption>Telas Diamonds Parts</figcaption></figure>
+      <figure><img src="img/tela-soft-oled.jpg" alt="Embalagem de tela Diamonds Parts Premium Soft OLED" width="520" height="750" loading="lazy" style="object-position:50% 0"><figcaption>Linha Premium</figcaption></figure>
+      <figure><img src="img/garrafa-termica.jpg" alt="Garrafa térmica com alça e estampa de tucano e arara" width="563" height="520" loading="lazy" style="object-position:62% 50%"><figcaption>Garrafas térmicas</figcaption></figure>
+      <figure class="ult"><img src="img/caixa-de-som.jpg" alt="Caixa de som portátil preta e laranja" width="335" height="235" loading="lazy" style="object-position:22% 50%"><figcaption>Caixas de som</figcaption></figure>
+    </div>
+    <form class="nota" id="nota" onsubmit="return false">
+      <div class="h"><h3 class="g">Seu pedido</h3><p>Marque o que você precisa e a mensagem vai pronta.</p></div>
+      <div class="l">
+        <label><input type="checkbox" value="telas">Telas</label>
+        <label><input type="checkbox" value="fones">Fones</label>
+        <label><input type="checkbox" value="carregadores e fontes">Carregadores e fontes</label>
+        <label><input type="checkbox" value="cabos">Cabos</label>
+        <label><input type="checkbox" value="power banks">Power banks</label>
+        <label><input type="checkbox" value="caixas de som">Caixas de som</label>
+        <label><input type="checkbox" value="garrafas térmicas">Garrafas térmicas</label>
       </div>
-      <img class="pic" src="img/japa-teste-tela.jpg" alt="Técnico testando tela de celular na bancada" style="aspect-ratio:4/5;max-height:460px;object-position:center 65%" width="563" height="1000">
-    </div>
-    <div class="grid grid-3">
-      <div class="card"><div class="ico">📱</div><h3>Troca de tela</h3><p>Tela trincada, touch falhando ou imagem manchada.</p></div>
-      <div class="card"><div class="ico">🔋</div><h3>Bateria</h3><p>Celular descarregando rápido ou desligando sozinho.</p></div>
-      <div class="card"><div class="ico">🔌</div><h3>Conector de carga</h3><p>Não carrega, só carrega em uma posição ou carrega devagar.</p></div>
-      <div class="card"><div class="ico">🔊</div><h3>Som e microfone</h3><p>Ninguém te escuta na ligação ou o alto-falante falhando.</p></div>
-      <div class="card"><div class="ico">📷</div><h3>Câmera</h3><p>Câmera embaçada, tremendo ou que não abre.</p></div>
-      <div class="card"><div class="ico">🛠</div><h3>Outros defeitos</h3><p>Chama no WhatsApp e conta o que está acontecendo.</p></div>
-    </div>
-    <div class="steps">
-      <div class="step"><div><h3>Chama no WhatsApp</h3><p>Diz o modelo e o defeito. A gente já adianta uma ideia de valor.</p></div></div>
-      <div class="step"><div><h3>Traz o aparelho</h3><p>Avaliamos na hora e você aprova o orçamento.</p></div></div>
-      <div class="step"><div><h3>Pega funcionando</h3><p>Serviço feito e testado na sua frente.</p></div></div>
-    </div>
-    <p style="margin-top:26px"><a class="btn btn-whats js-whats" data-tipo="conserto" data-origem="conserto" href="#" target="_blank" rel="noopener">Pedir orçamento pelo WhatsApp</a></p>
+      <div class="f"><a class="b b-ve" id="pedir" data-wa="Sou técnico/lojista e quero a tabela de atacado." href="https://wa.me/5588996431767"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Pedir tabela de atacado</a></div>
+    </form>
   </div>
-</section>
-
-<!-- ATACADO -->
-<section id="atacado" class="dark-sec">
-  <div class="wrap">
-    <span class="eyebrow">Atacado</span>
-    <h2>Fornecedor de confiança para sua bancada e sua loja</h2>
-    <p class="lead">Técnico ou lojista do Cariri: compre direto da Japa Cell, no Centro de Juazeiro, sem esperar frete de fora.</p>
-    <div class="prod">
-      <div><span>📱</span>Telas</div>
-      <div><span>🎧</span>Fones</div>
-      <div><span>⚡</span>Carregadores e fontes</div>
-      <div><span>🔗</span>Cabos</div>
-      <div><span>🔋</span>Power banks</div>
-      <div><span>🥤</span>Garrafas térmicas</div>
-      <div><span>🛒</span>Reposição para loja</div>
-      <div><span>💬</span>Consulte o que precisa</div>
-    </div>
-    <div class="gallery">
-      <figure><img class="pic" src="img/japa-caixas-telas.jpg" alt="Caixas de telas Diamond no atacado" width="562" height="1000"><figcaption>Telas Diamond para os modelos mais procurados</figcaption></figure>
-      <figure><img class="pic" src="img/japa-estoque-telas.jpg" alt="Estoque de telas para reposição" width="562" height="1000" loading="lazy"><figcaption>Estoque para reposição na hora</figcaption></figure>
-      <figure><img class="pic" src="img/japa-tela-diamond.jpg" alt="Tela Diamond Parts Premium Soft OLED" width="562" height="1000" loading="lazy"><figcaption>Linha Diamond Parts Premium</figcaption></figure>
-      <figure><img class="pic" src="img/japa-carregador.jpg" alt="Carregador turbo" width="563" height="1000" loading="lazy"><figcaption>Carregadores e fontes</figcaption></figure>
-      <figure><img class="pic" src="img/japa-garrafa.jpg" alt="Garrafa térmica" width="563" height="1000" loading="lazy"><figcaption>Garrafas térmicas</figcaption></figure>
-      <figure><img class="pic" src="img/japa-caixa-som.jpg" alt="Caixa de som bluetooth" width="563" height="1000" loading="lazy"><figcaption>Caixas de som e acessórios</figcaption></figure>
-    </div>
-    <div class="grid grid-3">
-      <div class="card"><div class="ico">💲</div><h3>Preço de atacado</h3><p>Margem para você revender ou cobrar seu serviço com folga.</p></div>
-      <div class="card"><div class="ico">📍</div><h3>Pronta entrega</h3><p>Precisou da peça hoje? Passa na loja e leva na hora.</p></div>
-      <div class="card"><div class="ico">🤝</div><h3>Atendimento de parceiro</h3><p>Quem compra sempre tem atendimento rápido pelo WhatsApp.</p></div>
-    </div>
-    <p style="margin-top:26px"><a class="btn btn-whats js-whats" data-tipo="atacado" data-origem="atacado" href="#" target="_blank" rel="noopener">Pedir tabela de atacado</a></p>
+  <div class="args">
+    <div><h3>Preço de atacado</h3><p>Margem para você revender ou cobrar seu serviço com folga.</p></div>
+    <div><h3>Pronta entrega</h3><p>Precisou da peça hoje? Passa na loja e leva na hora.</p></div>
+    <div><h3>Pedido pelo WhatsApp</h3><p>Quem compra sempre tem atendimento rápido, sem sair da bancada.</p></div>
   </div>
-</section>
+</div></section>
 
-<!-- FAQ (sem prazo de garantia: cliente não autorizou prometer) -->
-<section class="alt">
-  <div class="wrap">
-    <span class="eyebrow">Dúvidas</span>
-    <h2>Perguntas frequentes</h2>
-    <details><summary>Quanto custa o conserto?</summary><p>Depende do modelo e do defeito. Manda o modelo e o problema no WhatsApp que passamos o valor antes de qualquer serviço.</p></details>
+<section class="duv" id="duvidas"><div class="w">
+  <div class="cab"><h2>Dúvidas de quem chama</h2><p>Não achou a sua? Pergunta direto no WhatsApp.</p>
+    <a class="b b-pr" data-wa="Tenho uma dúvida:" href="https://wa.me/5588996431767"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Tirar uma dúvida</a></div>
+  <div>
+    <details open><summary>Quanto custa o conserto do celular?</summary><p>Depende do modelo e do defeito. Manda o modelo e o problema no WhatsApp que passamos o valor antes de qualquer serviço.</p></details>
     <details><summary>Demora quanto tempo?</summary><p>Muitos serviços, como troca de tela e bateria, saem no mesmo dia quando a peça está em estoque.</p></details>
     <details><summary>Preciso ter CNPJ para comprar no atacado?</summary><p>Atendemos técnicos e lojistas. Chama no WhatsApp, conta o que você precisa e passamos as condições.</p></details>
-    <details><summary>Vocês vendem capinhas?</summary><p>Nosso foco é peças, telas e acessórios eletrônicos (fones, carregadores, cabos, power banks).</p></details>
+    <details><summary>Vocês vendem capinhas?</summary><p>Nosso foco é peças, telas e acessórios eletrônicos: fones, carregadores, cabos e power banks.</p></details>
     <details><summary>Abre em feriado?</summary><p>Não abrimos em feriados. Nos demais dias, chama no WhatsApp para confirmar o horário.</p></details>
+    <details><summary>Onde fica a Japa Cell em Juazeiro do Norte?</summary><p>Na Rua da Conceição, 405, no Centro. A fachada é vermelha, com a placa Japa Cell.</p></details>
   </div>
-</section>
+</div></section>
 
-<!-- LOCAL -->
-<section id="local">
-  <div class="wrap local">
-    <div class="info">
-      <span class="eyebrow">Onde estamos</span>
-      <h2>Venha até a Japa Cell</h2>
-      <p><strong>Endereço:</strong><br>Rua da Conceição, 405 · Centro<br>Juazeiro do Norte · CE</p>
-      <!-- CONFIRMAR horário de funcionamento com o cliente -->
-      <p><strong>Horário:</strong><br>Consulte pelo WhatsApp · fechado em feriados</p>
-      <img class="pic" src="img/japa-fachada.jpg" alt="Fachada da Japa Cell na Rua da Conceição" style="aspect-ratio:4/3;margin:6px 0 14px;object-position:center 30%" width="563" height="1000" loading="lazy">
-      <p><strong>Instagram:</strong> <a href="https://instagram.com/japacell_atacado" target="_blank" rel="noopener" style="color:var(--brand)">@japacell_atacado</a></p>
-    </div>
-    <div class="map">
-      <iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Mapa Japa Cell"
-        src="https://www.google.com/maps?q=Rua+da+Concei%C3%A7%C3%A3o,+405,+Centro,+Juazeiro+do+Norte,+CE&output=embed"></iframe>
-    </div>
+<section class="onde" id="onde"><div class="w">
+  <div class="placa"><div><img src="img/fachada-japa-cell.jpg" alt="Fachada vermelha da Japa Cell na Rua da Conceição, 405, Centro de Juazeiro do Norte" width="640" height="760" loading="lazy"></div></div>
+  <div>
+    <h2>Onde fica a Japa Cell</h2>
+    <address class="end"><span class="rua">Rua da Conceição,</span><span class="num">405</span><span class="bai">Centro, Juazeiro do Norte - CE</span></address>
+    <dl><dt>Horário</dt><dd>Consulte pelo WhatsApp. Fechado em feriados.</dd><dt>WhatsApp</dt><dd>(88) 99643-1767</dd><dt>Instagram</dt><dd><a href="https://www.instagram.com/japacell_atacado/" target="_blank" rel="noopener">@japacell_atacado</a></dd></dl>
+    <div class="bts"><a class="b b-ve" href="https://maps.google.com/maps?cid=14542421261535629465" target="_blank" rel="noopener">Como chegar</a><a class="b b-li" data-wa="Qual é o horário de atendimento hoje?" href="https://wa.me/5588996431767">Confirmar o horário</a></div>
   </div>
-</section>
+</div></section>
 
-<!-- CTA FINAL -->
-<section class="final">
-  <div class="wrap">
-    <h2>Fala com a Japa Cell agora</h2>
-    <p class="lead">Escolhe o que você precisa e chama no WhatsApp.</p>
-    <div class="ctas">
-      <a class="btn btn-whats js-whats" data-tipo="conserto" data-origem="final" href="#" target="_blank" rel="noopener">Consertar meu celular</a>
-      <a class="btn btn-dark js-whats" data-tipo="atacado" data-origem="final" href="#" target="_blank" rel="noopener">Comprar no atacado</a>
-    </div>
-  </div>
-</section>
+<section class="fim"><div class="w"><div class="placa"><div>
+  <a class="met v" data-wa="Quero um orçamento para consertar meu celular. Modelo:" href="https://wa.me/5588996431767"><span><strong>Consertar meu celular</strong><span>Peça o orçamento pelo WhatsApp</span></span><svg class="i" aria-hidden="true"><use href="#wa"/></svg></a>
+  <a class="met p" data-wa="Sou técnico/lojista e quero a tabela de atacado." href="https://wa.me/5588996431767"><span><strong>Comprar no atacado</strong><span>Peça a tabela pelo WhatsApp</span></span><svg class="i" aria-hidden="true"><use href="#wa"/></svg></a>
+</div></div></div></section>
+</main>
 
-<footer>
-  <div class="wrap">Japa Cell · Assistência técnica e atacado de acessórios · Centro, Juazeiro do Norte, CE</div>
-</footer>
+<footer><div class="w">
+  <span class="logo"><img src="img/logo-japa-cell.jpg" alt="Japa Cell" width="392" height="126" loading="lazy"></span>
+  <p>Assistência técnica de celular e atacado de peças e acessórios<br>Rua da Conceição, 405, Centro, Juazeiro do&nbsp;Norte&nbsp;-&nbsp;CE</p>
+  <p>(88) 99643-1767</p>
+</div></footer>
 
-<a class="float js-whats" data-tipo="conserto" data-origem="flutuante" href="#" target="_blank" rel="noopener" aria-label="WhatsApp">
-  <svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-3.2-.7-2.7-1.1-4.4-3.8-4.6-4-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3Z"/></svg>
-</a>
+<div class="barra" id="barra"><a class="v" data-wa="Quero um orçamento para consertar meu celular. Modelo:" href="https://wa.me/5588996431767"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Consertar</a><a class="p" data-wa="Sou técnico/lojista e quero a tabela de atacado." href="https://wa.me/5588996431767"><svg class="i" aria-hidden="true"><use href="#wa"/></svg>Atacado</a></div>
 
 <script>
-  // Número do link da bio (wa.me/message/LXTODOKJQ5ATD1) = (88) 99643-1767, o mesmo da fachada
-  var WHATS = "5588996431767", WHATS_ATACADO = WHATS;
-  var p = new URLSearchParams(location.search), src = (p.get("utm_source")||"").toLowerCase();
-  var canal = "pelo site";
-  if (p.get("gclid") || src.indexOf("google")>-1) canal = "no Google";
-  else if (p.get("fbclid") || src.indexOf("ig")>-1 || src.indexOf("insta")>-1 || src.indexOf("facebook")>-1 || src.indexOf("meta")>-1) canal = "no Instagram";
-  var MSGS = {
-    conserto: "Olá! Vi a Japa Cell " + canal + " e quero um orçamento para consertar meu celular. Modelo: ",
-    atacado:  "Olá! Vi a Japa Cell " + canal + ". Sou técnico/lojista e quero a tabela de atacado."
-  };
-  document.querySelectorAll(".js-whats").forEach(function(a){
-    var tipo = a.dataset.tipo || "conserto";
-    var num = tipo === "atacado" ? WHATS_ATACADO : WHATS;
-    a.href = "https://wa.me/" + num + "?text=" + encodeURIComponent(MSGS[tipo]);
-    a.addEventListener("click", function(){
-      if (window.fbq) fbq("track","Lead",{tipo:tipo,origem:a.dataset.origem});
-      if (window.dataLayer) dataLayer.push({event:"clique_whatsapp",tipo:tipo,origem:a.dataset.origem});
-    });
-  });
+/* PB5: link do WhatsApp com rodízio de números e mensagem por origem. <a data-wa="Quero o quarto duplo."> acrescenta esse texto no fim da mensagem. O rastreio (pixel, GTM, conversão) é instalado pelo rastreio.py. */
+(function(){var C={numeros:["5588996431767"],mensagem:"Olá! Vi a Japa Cell pelo site.",google:"Olá! Vi a Japa Cell no Google.",instagram:"Olá! Vi a Japa Cell no Instagram."};
+var q=new URLSearchParams(location.search),s=(q.get('utm_source')||'').toLowerCase(),o='';
+if(q.has('gclid')||q.has('gbraid')||q.has('wbraid')||/google/.test(s))o='google';else if(q.has('fbclid')||/^(ig|fb)$|insta|face|meta/.test(s))o='instagram';
+var i=null;try{if(o)sessionStorage.setItem('pb5_o',o);o=sessionStorage.getItem('pb5_o')||o;i=localStorage.getItem('pb5_wa')}catch(e){}
+if(i===null||!C.numeros[+i]){i=Math.floor(Math.random()*C.numeros.length);try{localStorage.setItem('pb5_wa',i)}catch(e){}}
+document.querySelectorAll('[data-wa]').forEach(function(a){a.href='https://wa.me/'+C.numeros[+i]+'?text='+encodeURIComponent((C[o]||C.mensagem)+(a.dataset.wa?' '+a.dataset.wa:''));a.target='_blank';a.rel='noopener'});})();
+</script>
+<script>
+(function(){
+  // bloco de pedido: os itens marcados entram no fim da mensagem do atacado
+  var b=document.getElementById('pedir'),n=document.getElementById('nota'),base=b.href;
+  function monta(){var x=[].map.call(n.querySelectorAll('input:checked'),function(i){return i.value});b.href=base+(x.length?encodeURIComponent(' Preciso de: '+x.join(', ')+'.'):'')}
+  n.addEventListener('change',monta);monta();
+  if(!('IntersectionObserver' in window))return;
+  var barra=document.getElementById('barra');
+  new IntersectionObserver(function(e){barra.classList.toggle('on',!e[0].isIntersecting&&e[0].boundingClientRect.top<0)}).observe(document.getElementById('placa'));
+  document.documentElement.classList.add('js');
+  var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('on');o.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+  document.querySelectorAll('.ent').forEach(function(e){o.observe(e)});
+})();
 </script>
 </body>
 </html>
